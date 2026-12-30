@@ -1,0 +1,20 @@
+{
+  "seed": 73129,
+  "machine_count": 40,
+  "simulation_days": 90,
+  "sampling_interval_hours": 6,
+  "simulation_start": "2025-01-01T00:00:00Z",
+  "fault_horizon_hours": 48,
+  "fault_probability": 0.12,
+  "sensor_gap_probability": 0.02,
+  "maintenance_interval_days": 30,
+  "technician_hours_per_day": 8,
+  "inspection_cost": 500.0,
+  "missed_failure_cost": 5000.0,
+  "holdout_run": {
+    "name": "machine-held-out-v1",
+    "machine_fraction": 0.2,
+    "seed": 73129,
+    "time_train_fraction": 0.8
+  }
+}
